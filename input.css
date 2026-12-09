@@ -1,0 +1,61 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border: 0 solid;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+
+svg {
+  display: block;
+}
+
+@tailwind utilities;
+
+.saldo-oculto,
+.olho-fechado {
+  display: none;
+}
+
+#olho:checked ~ .app .saldo-visivel,
+#olho:checked ~ .app .olho-aberto {
+  display: none;
+}
+
+#olho:checked ~ .app .saldo-oculto,
+#olho:checked ~ .app .olho-fechado {
+  display: inline;
+}
+
+#olho:focus-visible ~ .app .olho-botao {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

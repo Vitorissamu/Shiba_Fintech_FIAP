@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shiba · Início</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-shiba-bg font-sans text-shiba-ink antialiased">
+  <!-- Controle do olho do saldo -->
+  <input type="checkbox" id="olho" class="sr-only" aria-label="Ocultar saldo" />
+  <div class="app mx-auto flex min-h-screen max-w-[1188px] gap-8 px-4 pb-24 pt-6 md:px-7 md:pb-10">
+
+    <!-- SIDEBAR (desktop) -->
+    <aside class="hidden w-[233px] shrink-0 md:block">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg class="h-6 w-6 text-shiba-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l3 7 7.5.7-5.7 5 1.8 7.4L12 17.6 5.4 21.6l1.8-7.4-5.7-5 7.5-.7z"/></svg>
+          <span class="text-[22px] font-semibold tracking-tight">shiba</span>
+        </div>
+        <a href="#" class="flex items-center gap-1.5 text-xs text-shiba-muted">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.8.6-1.5 1-1.5 2M12 17h.01"/></svg>
+          Ajuda
+        </a>
+      </div>
+
+      <nav class="mt-9 flex flex-col gap-2 text-sm" aria-label="Menu principal">
+        <a href="#" class="flex items-center gap-3 rounded-xl bg-shiba-sand px-3.5 py-3 font-semibold text-shiba-brown transition active:bg-shiba-brown active:text-white">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Início</a>
+        <a href="#" class="flex items-center gap-3 rounded-xl border border-shiba-line bg-white px-3.5 py-3 text-shiba-muted transition duration-150 hover:bg-shiba-sand hover:text-shiba-brown active:bg-shiba-brown active:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7a2 2 0 012-2h11v3"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M16 13.5h2"/></svg>Carteira</a>
+        <a href="#" class="flex items-center gap-3 rounded-xl border border-shiba-line bg-white px-3.5 py-3 text-shiba-muted transition duration-150 hover:bg-shiba-sand hover:text-shiba-brown active:bg-shiba-brown active:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg>Caixinhas</a>
+        <a href="#" class="flex items-center gap-3 rounded-xl border border-shiba-line bg-white px-3.5 py-3 text-shiba-muted transition duration-150 hover:bg-shiba-sand hover:text-shiba-brown active:bg-shiba-brown active:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l4 4-4 4-4-4zM12 13l4 4-4 4-4-4zM3 12l4-4 4 4-4 4zM13 12l4-4 4 4-4 4z" transform="scale(.9) translate(1.3 1.3)"/></svg>Área Pix</a>
+        <a href="#" class="flex items-center gap-3 rounded-xl border border-shiba-line bg-white px-3.5 py-3 text-shiba-muted transition duration-150 hover:bg-shiba-sand hover:text-shiba-brown active:bg-shiba-brown active:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>Pagamentos</a>
+        <a href="#" class="flex items-center gap-3 rounded-xl border border-shiba-line bg-white px-3.5 py-3 text-shiba-muted transition duration-150 hover:bg-shiba-sand hover:text-shiba-brown active:bg-shiba-brown active:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Perfil</a>
+      </nav>
+
+      <div class="mt-7 rounded-3xl bg-shiba-dark p-5 text-white">
+        <p class="text-xs text-white/70">Saldo disponível</p>
+        <p class="mt-2 text-[28px] font-semibold tracking-tight"><span class="saldo-visivel">R$ 8.450,32</span><span class="saldo-oculto" aria-hidden="true">R$ ••••••</span></p>
+        <a href="#" class="mt-3 flex items-center justify-between border-t border-white/15 pt-3 text-xs">Ver extrato da conta
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <a href="#" class="mt-5 flex items-center gap-3 rounded-2xl border border-shiba-line bg-white p-3.5 transition hover:bg-shiba-sand/70 active:bg-shiba-sand">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-shiba-sand text-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9M12 12c0-3 2-5 5-5 0 3-2 5-5 5zM12 14c0-2.5-1.8-4-4.5-4 0 2.5 1.8 4 4.5 4zM7 21h10"/></svg></span>
+        <span class="min-w-0 flex-1">
+          <span class="block text-[13px] font-semibold leading-tight">Sua reserva está crescendo</span>
+          <span class="mt-1 block text-[11px] leading-snug text-shiba-muted">R$ 2.000,00 guardados nas Caixinhas</span></span>
+        <svg class="h-4 w-4 shrink-0 text-shiba-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="min-w-0 flex-1">
+      <header class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-shiba-sand text-sm font-semibold text-shiba-brown">VY</span>
+          <div>
+            <p class="text-xs text-shiba-muted">Bom dia,</p>
+            <h1 class="text-lg font-semibold leading-tight">Vitor</h1>
+          </div>
+        </div>
+        <button type="button" class="relative rounded-full p-1.5 transition hover:bg-shiba-sand active:bg-shiba-brown active:text-white" aria-label="Notificações">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1112 0c0 6 2 7.5 2 7.5H4S6 15 6 9zM10 20a2 2 0 004 0"/></svg>
+          <span class="absolute right-1 top-1 h-1.5 w-1.5 rounded-full bg-shiba-brown"></span>
+        </button>
+      </header>
+
+      <!-- Saldo -->
+      <section class="mt-6 rounded-3xl bg-shiba-dark px-6 py-5 text-white" aria-label="Saldo">
+        <div class="flex items-start justify-between">
+          <p class="text-xs text-white/70">Saldo disponível</p>
+          <label for="olho" class="olho-botao -m-1.5 cursor-pointer rounded-full p-1.5 transition hover:bg-white/10 active:bg-white/20" title="Mostrar ou ocultar saldo">
+            <span class="sr-only">Mostrar ou ocultar saldo</span>
+            <span class="olho-aberto"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <span class="olho-fechado"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10 10 0 0112 5c6.5 0 10 7 10 7a17 17 0 01-3.2 4.1M6.6 6.6C3.6 8.5 2 12 2 12s3.5 7 10 7a9.7 9.7 0 004.4-1M9.9 9.9a3 3 0 004.2 4.2"/></svg></span>
+          </label>
+        </div>
+        <p class="mt-2 text-3xl font-semibold tracking-tight md:text-[32px]"><span class="saldo-visivel">R$ 8.450,32</span><span class="saldo-oculto" aria-hidden="true">R$ ••••••</span></p>
+        <a href="#" class="mt-3 flex items-center justify-between border-t border-white/15 pt-3 text-xs">Ver extrato da conta
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </section>
+
+      <!-- Ações rápidas -->
+      <section class="mt-6 grid grid-cols-4 gap-2 text-center text-xs" aria-label="Ações rápidas">
+        <a href="#" class="group flex flex-col items-center gap-2 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-shiba-brown">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-shiba-sand text-shiba-brown transition duration-150 group-hover:bg-shiba-brown/15 group-active:scale-95 group-active:bg-shiba-brown group-active:text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4"/></svg></span>Pix</a>
+        <a href="#" class="group flex flex-col items-center gap-2 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-shiba-brown">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-shiba-sand text-shiba-brown transition duration-150 group-hover:bg-shiba-brown/15 group-active:scale-95 group-active:bg-shiba-brown group-active:text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 6v12M8.5 6v12M12 6v12M15 6v12M18.5 6v12"/></svg></span>Pagar</a>
+        <a href="#" class="group flex flex-col items-center gap-2 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-shiba-brown">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-shiba-sand text-shiba-brown transition duration-150 group-hover:bg-shiba-brown/15 group-active:scale-95 group-active:bg-shiba-brown group-active:text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></span>Transferir</a>
+        <a href="#" class="group flex flex-col items-center gap-2 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-shiba-brown">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-shiba-sand text-shiba-brown transition duration-150 group-hover:bg-shiba-brown/15 group-active:scale-95 group-active:bg-shiba-brown group-active:text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/></svg></span>Cartões</a>
+      </section>
+
+      <!-- Reserva -->
+      <a href="#" class="mt-6 flex items-center gap-3 rounded-2xl border border-shiba-line bg-white px-4 py-3.5 transition hover:bg-shiba-sand/70 active:bg-shiba-sand">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-shiba-sand text-shiba-brown">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9M12 12c0-3 2-5 5-5 0 3-2 5-5 5zM12 14c0-2.5-1.8-4-4.5-4 0 2.5 1.8 4 4.5 4zM7 21h10"/></svg></span>
+        <span class="min-w-0 flex-1">
+          <span class="block text-sm font-semibold">Sua reserva está crescendo</span>
+          <span class="mt-0.5 block text-xs text-shiba-muted">R$ 2.000,00 guardados nas Caixinhas</span></span>
+        <svg class="h-4 w-4 shrink-0 text-shiba-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+
+      <!-- Transações -->
+      <section class="mt-6" aria-labelledby="titulo-transacoes">
+        <div class="flex items-center justify-between">
+          <h2 id="titulo-transacoes" class="text-[15px] font-semibold">Últimas transações</h2>
+          <a href="#" class="rounded px-1 text-xs font-semibold text-shiba-brown transition hover:bg-shiba-sand active:bg-shiba-brown active:text-white">Ver todas</a>
+        </div>
+        <ul class="mt-3">
+          <li class="-mx-2 flex items-center gap-3 border-b border-shiba-line px-2 py-3.5 transition hover:bg-shiba-sand/60 active:bg-shiba-sand">
+            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-shiba-sand text-shiba-brown">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7L7 17M7 8v9h9"/></svg></span>
+            <div class="min-w-0 flex-1">
+              <p class="truncate text-[13px] font-semibold">Salário recebido</p>
+              <p class="text-[11px] text-shiba-muted">FIAP · Hoje, 08:32</p></div>
+            <p class="whitespace-nowrap text-xs font-semibold text-shiba-brown">+ R$ 5.200,00</p>
+          </li>
+          <li class="-mx-2 flex items-center gap-3 border-b border-shiba-line px-2 py-3.5 transition hover:bg-shiba-sand/60 active:bg-shiba-sand">
+            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F1EDEB] text-shiba-muted">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <div class="min-w-0 flex-1">
+              <p class="truncate text-[13px] font-semibold">Pix enviado</p>
+              <p class="text-[11px] text-shiba-muted">Guilherme Moura · Ontem, 19:45</p></div>
+            <p class="whitespace-nowrap text-xs font-semibold">− R$ 150,00</p>
+          </li>
+          <li class="-mx-2 flex items-center gap-3 border-b border-shiba-line px-2 py-3.5 transition hover:bg-shiba-sand/60 active:bg-shiba-sand">
+            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F1EDEB] text-shiba-muted">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg></span>
+            <div class="min-w-0 flex-1">
+              <p class="truncate text-[13px] font-semibold">Mercado Atacadão</p>
+              <p class="text-[11px] text-shiba-muted">Cartão de débito · Ontem</p></div>
+            <p class="whitespace-nowrap text-xs font-semibold">− R$ 238,90</p>
+          </li>
+          <li class="-mx-2 flex items-center gap-3 border-b border-shiba-line px-2 py-3.5 transition hover:bg-shiba-sand/60 active:bg-shiba-sand">
+            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F1EDEB] text-shiba-muted">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span>
+            <div class="min-w-0 flex-1">
+              <p class="truncate text-[13px] font-semibold">Conta de energia</p>
+              <p class="text-[11px] text-shiba-muted">Boleto · 09 out.</p></div>
+            <p class="whitespace-nowrap text-xs font-semibold">− R$ 123,99</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <!-- NAVEGAÇÃO INFERIOR (mobile) -->
+  <nav class="fixed inset-x-0 bottom-0 z-10 flex justify-around border-t border-shiba-line bg-white px-2 py-2 text-[10px] text-shiba-muted md:hidden" aria-label="Menu principal">
+    <a href="#" class="flex flex-col items-center gap-1 rounded-lg px-2 py-1 font-semibold text-shiba-brown transition active:scale-95 active:bg-shiba-sand">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Início</a>
+    <a href="#" class="flex flex-col items-center gap-1 rounded-lg px-2 py-1 transition hover:text-shiba-brown active:scale-95 active:bg-shiba-sand active:text-shiba-brown">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M4 7a2 2 0 012-2h11v3M16 13.5h2"/></svg>Carteira</a>
+    <a href="#" class="flex flex-col items-center gap-1 rounded-lg px-2 py-1 transition hover:text-shiba-brown active:scale-95 active:bg-shiba-sand active:text-shiba-brown">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg>Caixinhas</a>
+    <a href="#" class="flex flex-col items-center gap-1 rounded-lg px-2 py-1 transition hover:text-shiba-brown active:scale-95 active:bg-shiba-sand active:text-shiba-brown">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l4 4-4 4-4-4zM12 13l4 4-4 4-4-4zM3 12l4-4 4 4-4 4zM13 12l4-4 4 4-4 4z" transform="scale(.9) translate(1.3 1.3)"/></svg>Pix</a>
+    <a href="#" class="flex flex-col items-center gap-1 rounded-lg px-2 py-1 transition hover:text-shiba-brown active:scale-95 active:bg-shiba-sand active:text-shiba-brown">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Perfil</a>
+  </nav>
+</body>
+</html>
